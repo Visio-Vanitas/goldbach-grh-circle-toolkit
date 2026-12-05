@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.WeylDifferencingHuaKit
 import GoldbachCircleToolkit.KloostermanDispersionKit
 import GoldbachCircleToolkit.WeilDispersionKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyPolynomialAndDispersion
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -237,4 +237,4 @@ theorem weilDispersionOneThirdMarginDemo {N R₀ M₁ L : ℝ}
   ⟨fun hR27 => kloosterman1926_two_sevenths_margin hN hR hL hR27 hM,
    fun hR13 => (weil_one_third_and_two_fifths_margin hN hR hL).1 hR13 hM⟩
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyPolynomialAndDispersion

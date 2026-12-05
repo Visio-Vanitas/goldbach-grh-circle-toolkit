@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.DepthConservationKit
 import GoldbachCircleToolkit.ApBlockSieveTrimKit
 import GoldbachCircleToolkit.RamareParityIdentityKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacySieveAndBuchstab
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -136,7 +136,9 @@ theorem ramareParityIdentityDemo :
   · simpa using (GoldbachCircleToolkit.RamareParity.reflected_liouville_dilation_eq (d := 3) (N := 10) (by decide))
   · exact GoldbachCircleToolkit.RamareParity.cofactor_cauchy_schwarz_prime_indicator {2, 3, 4, 5, 6} (fun _ => (1 : ℂ))
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacySieveAndBuchstab
+
+namespace GoldbachCircleToolkitExamples.LegacySieveAndBuchstab
 
 /-- End-to-end call of `GoldbachCircleToolkit.surv_card_split` at `n = 66`,
 where the window is `[22, 44]` and `⌊66^(1/3)⌋ = 4`. -/
@@ -145,3 +147,5 @@ theorem buchstabLevelDemo :
       = (GoldbachCircleToolkit.surv 66 4).card := by
   have h := GoldbachCircleToolkit.surv_card_split (n := 66) (by decide : (4 : Nat) <= 27)
   omega
+
+end GoldbachCircleToolkitExamples.LegacySieveAndBuchstab

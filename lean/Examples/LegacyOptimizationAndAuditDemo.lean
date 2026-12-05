@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.IncidenceCollinearityKit
 import GoldbachCircleToolkit.FiniteCoverageKit
 import GoldbachCircleToolkit.WeightedCovarianceKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyOptimizationAndAudit
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -158,4 +158,4 @@ theorem weightedCovarianceBoundaryDemo {ι E : Type*}
       WeightedCovariance.weightedCovarianceEnergy S w (fun _ => v) = 0 := by
   simp [WeightedCovariance.weightedCovarianceEnergy]
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyOptimizationAndAudit

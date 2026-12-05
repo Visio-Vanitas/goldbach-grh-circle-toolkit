@@ -20,7 +20,7 @@ import GoldbachCircleToolkit.FiniteBlockAnchorKit
 import GoldbachCircleToolkit.ChebyshevKernelSieveKit
 import GoldbachCircleToolkit.PartialSummationKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyExplicitAndCert
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -152,4 +152,4 @@ theorem partialSummationDemo (n : ℕ) (hn : 2 ≤ n) :
     have hp2 : 2 ≤ p := hpprime.two_le
     exact ⟨by omega, hpn⟩
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyExplicitAndCert

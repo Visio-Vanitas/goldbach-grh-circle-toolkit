@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.FejerSamplingKit
 import GoldbachCircleToolkit.PlancherelMellinPrimeKit
 import GoldbachCircleToolkit.ArithProgCircleKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyArcsAndKernel
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -107,4 +107,4 @@ theorem apPrescribedResidueBridgeDemo {q a b n : ℕ} (hn : 1 ≤ n)
     ∃ p r : ℕ, Nat.Prime p ∧ Nat.Prime r ∧ p + r = n ∧ Nat.mod p q = a ∧ Nat.mod r q = b :=
   ap_exists_prime_pair_of_mangoldtConv_gt hn hgt
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyArcsAndKernel

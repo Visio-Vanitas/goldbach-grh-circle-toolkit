@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.CongruenceVarianceCircleKit
 import GoldbachCircleToolkit.LinnikMechanism2Mod3Kit
 import GoldbachCircleToolkit.CenteredBilinearReflectionKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyLinnikAndCongruence
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -131,4 +131,4 @@ theorem centeredBilinearReflectionDemo (w : ℕ → ℝ) (n D₁ H₁ D₂ H₂ 
   ⟨arcBand_norm_integral_eq_abs_re w n D₁ H₁ D₂ H₂,
    centeredMangoldt_mod3_strip_transfer hA hN⟩
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyLinnikAndCongruence

@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.LargeValuesRankinSieveKit
 import GoldbachCircleToolkit.FiniteCosetSpectralKit
 import GoldbachCircleToolkit.PositiveSpectralExcessKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyHarmonicAndDirichlet
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -163,4 +163,4 @@ theorem positiveSpectralExcessDemo {H : Type*} [NormedAddCommGroup H]
     PositiveSpectralExcess.positiveExcessPerturbation S S hs hs t 0 ‖S - algebraMap ℝ _ t‖
       le_rfl (norm_nonneg _) (by simp) (by simp)
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyHarmonicAndDirichlet

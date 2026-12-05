@@ -22,7 +22,7 @@ import GoldbachCircleToolkit.ResidueCapacityMatchingKit
 import GoldbachCircleToolkit.PadicOrbitIndexKit
 import GoldbachCircleToolkit.ResidueCrossMomentKit
 
-namespace GoldbachCircleToolkitExamples
+namespace GoldbachCircleToolkitExamples.LegacyAdditiveAndResidue
 
 open Finset GoldbachCircleToolkit ArithmeticFunction
 open scoped BigOperators Classical
@@ -158,4 +158,4 @@ theorem squareRootCountFifteenDemo : SquarefreeQuadraticRoots.rootCard 15 3 = 2 
       SquarefreeQuadraticRoots.root_card_odd_prime (by decide : Nat.Prime 5) (by decide)]
   decide
 
-end GoldbachCircleToolkitExamples
+end GoldbachCircleToolkitExamples.LegacyAdditiveAndResidue
